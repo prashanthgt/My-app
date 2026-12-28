@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="kn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#8a3c2d">
+  <meta name="description" content="ಕನ್ನಡ ಭಜನೆಗಳು ಮತ್ತು ಹಾಡುಗಳ ಸಂಗ್ರಹ">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>ಭಜನ ಮಾಲಿಕಾ</title>
+</head>
+<body>
+  <header class="topbar">
+    <button class="back" id="backButton" aria-label="ಹಾಡುಗಳ ಪಟ್ಟಿಗೆ ಹಿಂತಿರುಗಿ" hidden>←</button>
+    <div class="brand"><span class="brand-mark" aria-hidden="true">♫</span><div><h1>ಭಜನ ಮಾಲಿಕಾ</h1><p>ಕನ್ನಡ ಭಜನೆಗಳ ಸಂಗ್ರಹ</p></div></div>
+    <button class="install" id="installButton" hidden>Install</button>
+  </header>
+  <main>
+    <section id="listView" class="view">
+      <div class="intro"><p class="eyebrow">ನಿಮ್ಮ ಭಕ್ತಿಗೀತೆಗಳು</p><h2>ಹಾಡುಗಳ ಪಟ್ಟಿ</h2><p class="subtle">ಹಾಡನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಓದಿ</p></div>
+      <label class="search"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="ಹಾಡು ಹುಡುಕಿ..." autocomplete="off"></label>
+      <p id="songCount" class="count"></p>
+      <div id="songList" class="song-list" aria-live="polite"></div>
+      <p id="emptyMessage" class="empty" hidden>ಹಾಡುಗಳು ಕಂಡುಬಂದಿಲ್ಲ.</p>
+    </section>
+    <section id="readerView" class="view reader" hidden>
+      <div class="reader-heading"><p class="eyebrow">ಭಜನೆ</p><h2 id="songTitle"></h2></div>
+      <div class="size-control"><span>ಅಕ್ಷರ ಗಾತ್ರ</span><button id="smaller" aria-label="ಅಕ್ಷರ ಚಿಕ್ಕದಾಗಿಸಿ">A−</button><input id="fontSize" type="range" min="18" max="38" value="24" aria-label="ಅಕ್ಷರ ಗಾತ್ರ"><button id="larger" aria-label="ಅಕ್ಷರ ದೊಡ್ಡದಾಗಿಸಿ">A+</button></div>
+      <article id="songText" class="song-text"></article>
+    </section>
+  </main>
+  <footer>ಭಜನ ಮಾಲಿಕಾ <span>•</span> ಆಫ್‌ಲೈನ್ ಓದಿಗೆ ಸಿದ್ಧ</footer>
+  <script src="./app.js" defer></script>
+</body>
+</html>
+
+
+

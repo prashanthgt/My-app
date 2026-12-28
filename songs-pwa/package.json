@@ -1,0 +1,11 @@
+{
+  "name": "bhajana-malika-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Installable Kannada bhajan reader PWA",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "dev": "node build.mjs && node server.mjs"
+  }
+}

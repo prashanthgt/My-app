@@ -1,0 +1,15 @@
+{
+  "name": "ಭಜನ ಮಾಲಿಕಾ",
+  "short_name": "ಭಜನ ಮಾಲಿಕಾ",
+  "description": "ಕನ್ನಡ ಭಜನೆಗಳು ಮತ್ತು ಹಾಡುಗಳ ಸಂಗ್ರಹ",
+  "lang": "kn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffdfa",
+  "theme_color": "#8a3c2d",
+  "icons": [
+    {"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  ]
+}
